@@ -1,4 +1,4 @@
-[Inicio](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki)
+[Inicio](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki)
 
 ## ASRs Seguridad:
 
@@ -14,12 +14,12 @@
 
 ## Vistas de Arquitectura
 
-* [Vistas de Arquitectura](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-4---Vistas-de-Arquitectura)
+* [Vistas de Arquitectura](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-4---Vistas-de-Arquitectura)
 
 ## Experimentación
 
-* [Experimento](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Experimento-Sprint-4)
+* [Experimento](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Experimento-Sprint-4)
 
 ## Retrospectiva
 
-* [Retrospectiva Sprint 4](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Retrospectiva-Sprint-4)
+* [Retrospectiva Sprint 4](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Retrospectiva-Sprint-4)

@@ -1,4 +1,4 @@
-[Inicio](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki)
+[Inicio](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki)
 
 ## ASRs Latencia:
 
@@ -14,17 +14,17 @@
 
 ## Vistas de Arquitectura
 
-* [Vistas](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-1---Vistas-de-Arquitectura)
+* [Vistas](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-1---Vistas-de-Arquitectura)
 
 ## Experimentación
 
-* [Diseño y Resultado](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Experimento-Sprint-1)
+* [Diseño y Resultado](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Experimento-Sprint-1)
 
 ## Retrospectiva
 
-* [Retrospectiva del Sprint 1](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Retrospectiva-Sprint-1)
+* [Retrospectiva del Sprint 1](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Retrospectiva-Sprint-1)
 
 ## Video
 
 * [Video del Sprint 1 - Youtube](https://www.youtube.com/watch?v=7NwK81fIfDs)
-* [Video del Sprint 1 - Github](https://github.com/MISO-4206/201820-Repo-Grupo-04/blob/master/Latencia/Grupo4_Sprint1.mp4)
+* [Video del Sprint 1 - Github](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/blob/master/Latencia/Grupo4_Sprint1.mp4)

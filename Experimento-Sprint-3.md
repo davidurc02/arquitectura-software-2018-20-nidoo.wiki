@@ -1,4 +1,4 @@
-**[Volver al sprint 3](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-3---Disponibilidad)**
+**[Volver al sprint 3](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-3---Disponibilidad)**
 
 # Experimento de Disponibilidad
 <p align="justify">Antes de describir el desarrollo del experimento, es importante recordar que las tácticas utilizadas para esta parte del proyecto fueron:</p>
@@ -35,14 +35,14 @@ Tomando como referencia las tacticas anteriormente listadas y con el propósito 
 ### Propósito
 
 <p align=justify>
-El objetivo de este experimento fue satisfacer el <a href="https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/ASR" target="_blank"><strong>ASR D5</strong></a> implementando un sistema de base de datos distribuido que garantice transacciones <a href="https://searchsqlserver.techtarget.com/definition/ACID" target="_blank"><strong>ACID</strong></a> altamente consistentes y proporciones un API SQL familiar para estructurar, manipular y consultar datos.
+El objetivo de este experimento fue satisfacer el <a href="https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/ASR" target="_blank"><strong>ASR D5</strong></a> implementando un sistema de base de datos distribuido que garantice transacciones <a href="https://searchsqlserver.techtarget.com/definition/ACID" target="_blank"><strong>ACID</strong></a> altamente consistentes y proporciones un API SQL familiar para estructurar, manipular y consultar datos.
 </p>
 
 Validar el estilo y las tacticas en este punto de sensibilidad requirió:
 
 1. **SSO en modo Cluster***
 2. **CockroachDB en modo Cluster***
-3. **[Aplicación de Pruebas](https://github.com/MISO-4206/201820-Repo-Grupo-04/tree/master/Disponibilidad)***
+3. **[Aplicación de Pruebas](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/tree/master/Disponibilidad)***
 >'*' En la sección Recursos Requeridos se describen detalladamente estos elementos
 
 En este punto, creemos importante mencionar un par de aspectos teóricos que fundamentan la configuración de CockroachDB. CockroachDB tiene su propio modelo de disponibilidad denominado **Multi-Activo**.

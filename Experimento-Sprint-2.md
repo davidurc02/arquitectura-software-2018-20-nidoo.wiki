@@ -1,9 +1,9 @@
-**[Volver al Sprint 2](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-2---Escalabilidad)**
+**[Volver al Sprint 2](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-2---Escalabilidad)**
 
 # Experimento de Escalabilidad
 <p align="justify">Antes de describir el desarrollo del experimento, es importante recordar que la táctica utilizada para esta parte del proyecto fue:</p>
 
-> [Reducir la contienda a través de la replicación](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-2---Vistas-de-Arquitectura#t%C3%A1cticas-utilizadas), aplicando el estilo de arquitectura "Load   Balancer   +   Stateless   nodes   +   Scalable   Storage"
+> [Reducir la contienda a través de la replicación](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-2---Vistas-de-Arquitectura#t%C3%A1cticas-utilizadas), aplicando el estilo de arquitectura "Load   Balancer   +   Stateless   nodes   +   Scalable   Storage"
 
 ## Diseño del experimento
 
@@ -28,9 +28,9 @@ Para la experimentación del sprint 2 se estructuró una prueba que permitiera a
 ### Propósito
 
 > **Antecedentes:**
-La carga de trabajo que venía soportando el sistema de autenticación era de 50 peticiones por segundo con un tiempo de respuesta mayor ([14 segundos](http://bit.ly/2PKlGyU)) al que se encuentra en el [ASR L1](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/ASR) . El sistema cumplía con este requerimiento arquitecturalmente significativo siempre y cuando se hicieran solo [10 peticiones](http://bit.ly/2PRJ7WQ) por segundo. 
+La carga de trabajo que venía soportando el sistema de autenticación era de 50 peticiones por segundo con un tiempo de respuesta mayor ([14 segundos](http://bit.ly/2PKlGyU)) al que se encuentra en el [ASR L1](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/ASR) . El sistema cumplía con este requerimiento arquitecturalmente significativo siempre y cuando se hicieran solo [10 peticiones](http://bit.ly/2PRJ7WQ) por segundo. 
 
-El objetivo de este experimento fue satisfacer el [ASR E5](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/ASR) escalando la carga de trabajo durante 1 minuto a mínimo 1320 peticiones por segundo (tercera parte de los 4000 usuarios que espera tener Nidoo) con un tiempo de respuesta menor a 5 segundos.
+El objetivo de este experimento fue satisfacer el [ASR E5](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/ASR) escalando la carga de trabajo durante 1 minuto a mínimo 1320 peticiones por segundo (tercera parte de los 4000 usuarios que espera tener Nidoo) con un tiempo de respuesta menor a 5 segundos.
 
 Validar el estilo y la tactica en este punto de sensibilidad requirió:
 
@@ -61,7 +61,7 @@ En cuanto a la prueba con <strong><a href="https://gatling.io/" target="_blank">
 * Sistema de Volúmenes Persistentes (PVs) basados en el sistema de archivos **[GlusterFS](https://www.gluster.org/)**.
 * Un despliegue de **[Postgres](https://github.com/helm/charts/tree/master/stable/postgresql)** de única instancia usando un volumen persistente sobre Kubernetes.
 * Un despliegue de Keycloak en modo cluster sobre Kubernetes usando dos instancias.
-* **[Aplicación*](https://github.com/MISO-4206/201820-Repo-Grupo-04/tree/master/Escalabilidad)** desarrollada en Scala implementando Gatling con el objeto de ejecutar las pruebas. Es importante indicar que esta prueba se basó en el trabajo denominado **keycloak-benchmark** de **[Radim Vansa](https://github.com/rvansa/keycloak-benchmark)**.
+* **[Aplicación*](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/tree/master/Escalabilidad)** desarrollada en Scala implementando Gatling con el objeto de ejecutar las pruebas. Es importante indicar que esta prueba se basó en el trabajo denominado **keycloak-benchmark** de **[Radim Vansa](https://github.com/rvansa/keycloak-benchmark)**.
 
  >'*' La aplicación de pruebas genera diversas tareas en el SSO:
  * Crear un **[Realm](https://www.keycloak.org/docs/latest/server_admin/index.html#_create-realm)** predeterminado (json) para la prueba vía Interfaz de Linea de Comandos.
@@ -141,13 +141,13 @@ A continuación se presentan algunos de los hechos más destacados en las prueba
 [[/images/sprint2/Experimento-12988-013LoginNumerOfResponsesPerSecond.png|Experimento-12988-013LoginNumerOfResponsesPerSecond]]
 
 #### Conclusión
-Una vez se implementaron el estilo [Load Balancer + Shared Nothing Units](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-2---Vistas-de-Arquitectura#estilo-utilizado) y la táctica [Reducir la contienda a través de la replicación](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-2---Vistas-de-Arquitectura#t%C3%A1cticas-utilizadas) con 2 unidades de procesamiento, se observa, en las pruebas, que el [ASR-E5](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/ASR) ha sido cumplido, el sistema escala, durante 5 minuto, a 12988 peticiones por segundo con un tiempo de respuesta de 2.3 segundos. Por esto, se concluye que la decisiones tomadas son correctas y el sistema quedará con el estilo y la táctica planteada.
+Una vez se implementaron el estilo [Load Balancer + Shared Nothing Units](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-2---Vistas-de-Arquitectura#estilo-utilizado) y la táctica [Reducir la contienda a través de la replicación](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-2---Vistas-de-Arquitectura#t%C3%A1cticas-utilizadas) con 2 unidades de procesamiento, se observa, en las pruebas, que el [ASR-E5](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/ASR) ha sido cumplido, el sistema escala, durante 5 minuto, a 12988 peticiones por segundo con un tiempo de respuesta de 2.3 segundos. Por esto, se concluye que la decisiones tomadas son correctas y el sistema quedará con el estilo y la táctica planteada.
 
 A continuación se visualizan las pruebas realizadas:
 
-* 229 peticiones por segundo, durante 1 minuto, con un tiempo de respuesta de 0.05 segundos y una tasa de error de 0.0 % [Resumen caso](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Experimento-Sprint-2#resumen-global-de-la-prueba).
-* 2634 peticiones por segundo, durante 1 minuto, con un tiempo de respuesta de 0.2 segundos y una tasa de error de 0.0 % [Resumen caso](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Experimento-Sprint-2#resumen-global-de-la-prueba-1).
-* 12988 peticiones por segundo, durante 1 minuto, con un tiempo de respuesta de 2.3 segundos y una tasa de error de 2 peticiones [Resumen caso](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Experimento-Sprint-2#resumen-global-de-la-prueba-2).
+* 229 peticiones por segundo, durante 1 minuto, con un tiempo de respuesta de 0.05 segundos y una tasa de error de 0.0 % [Resumen caso](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Experimento-Sprint-2#resumen-global-de-la-prueba).
+* 2634 peticiones por segundo, durante 1 minuto, con un tiempo de respuesta de 0.2 segundos y una tasa de error de 0.0 % [Resumen caso](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Experimento-Sprint-2#resumen-global-de-la-prueba-1).
+* 12988 peticiones por segundo, durante 1 minuto, con un tiempo de respuesta de 2.3 segundos y una tasa de error de 2 peticiones [Resumen caso](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Experimento-Sprint-2#resumen-global-de-la-prueba-2).
 
 No obstante, y aunque las pruebas presentan resultados satisfactorios, se podría agregar un nodo adicional al cluster de Kubernetes para reducir el tiempo promedio de repuesta en condiciones de "estrés".
 

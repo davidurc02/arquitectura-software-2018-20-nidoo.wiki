@@ -1,4 +1,4 @@
-[Volver al sprint 4](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-4---Seguridad)
+[Volver al sprint 4](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-4---Seguridad)
 
 # ASR considerandos durante este sprint
 * [ASR-S4 - Asegurar que los datos del cliente no sean filtrados hacia personas no autorizadas](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/19?milestone=206063)

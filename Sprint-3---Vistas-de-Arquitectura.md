@@ -1,4 +1,4 @@
-[Volver al sprint 3](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-3---Escalabilidad)
+[Volver al sprint 3](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-3---Escalabilidad)
 
 # ASR considerandos durante este sprint
 * [ASR-D5 - Registro de sitios de parqueo](https://tree.taiga.io/project/durodriguez-arquitectura-nidoo/us/10?milestone=206062)

@@ -1,13 +1,13 @@
-[Inicio](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki)
+[Inicio](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki)
 
 # Stakeholders
 
-* [Usuario corporativo](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Stakeholder-Usuario-Corporativo)
-* [Usuario Individual](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Stakeholder-Usuario-Individual)
-* [Oferente](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Stakeholder-Oferente)
-* [Usuario no inscrito](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Stakeholder-Usuario-no-Inscrito)
-* [Gerente de proyecto](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Stakeholder-Gerente-de-Proyecto)
-* [Usuario Externo](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Stakeholder-Usuario-Externo)
+* [Usuario corporativo](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Stakeholder-Usuario-Corporativo)
+* [Usuario Individual](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Stakeholder-Usuario-Individual)
+* [Oferente](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Stakeholder-Oferente)
+* [Usuario no inscrito](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Stakeholder-Usuario-no-Inscrito)
+* [Gerente de proyecto](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Stakeholder-Gerente-de-Proyecto)
+* [Usuario Externo](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Stakeholder-Usuario-Externo)
 
 # Consolidado Stakeholders e historias de usuario
 

@@ -1,4 +1,4 @@
-**[Volver al sprint 4](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-4---Seguridad)**
+**[Volver al sprint 4](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-4---Seguridad)**
 
 # Experimento de Seguridad
 
@@ -31,14 +31,14 @@ Finalmente para analizar que lo implementado realmente cumpliera con su objetivo
 ### Propósito
 
 <p align=justify>
-El objetivo de este experimento fue satisfacer el <a href="https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/ASR" target="_blank"><strong>ASR S4</strong></a> implementando servicios, técnicas y principios que minimicen la probabilidad de incidencia de las principales amenazas de seguridad descritas en el patrón de ataques <strong>STRIDE</strong> y <strong>OWASP Top 10</strong>.
+El objetivo de este experimento fue satisfacer el <a href="https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/ASR" target="_blank"><strong>ASR S4</strong></a> implementando servicios, técnicas y principios que minimicen la probabilidad de incidencia de las principales amenazas de seguridad descritas en el patrón de ataques <strong>STRIDE</strong> y <strong>OWASP Top 10</strong>.
 </p>
 
 Validar el estilo y las tacticas en este punto de sensibilidad requirió:
 
 1. **SSO en modo Cluster***
 2. **CockroachDB en modo Cluster***
-3. **[Aplicación de Pruebas](https://github.com/MISO-4206/201820-Repo-Grupo-04/tree/master/Seguridad)***
+3. **[Aplicación de Pruebas](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/tree/master/Seguridad)***
 4. **Servidor de Sonarqube**
 5. **Implementación del servicio Clouflare**
 5. **Escaneo de vulnerabilidades con Nessus**

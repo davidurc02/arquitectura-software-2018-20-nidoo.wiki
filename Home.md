@@ -16,3 +16,7 @@ En este espacio se encontrará la documentación de la arquitectura de software 
 ## Alcance
 
 El alcance del desarrollo de esta arquitectura es estar en un modelo por horas en menos de 12 meses. Se va a empezar a entrar a otras ciudades durante este tiempo. Se cuenta con recursos de desarrollo que mantienen y actualizan la plataforma.
+
+
+Esta URL ya no es
+https://github.com/MISO-4206/201820-Repo-Grupo-04/

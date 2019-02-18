@@ -1,4 +1,4 @@
-[Volver al sprint 2](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-1---Latencia)
+[Volver al sprint 2](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-1---Latencia)
 
 # Explicación del diseño
 

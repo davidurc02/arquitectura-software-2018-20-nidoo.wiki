@@ -1,4 +1,4 @@
-[Inicio](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki)
+[Inicio](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki)
 
 ## Vista de información Sprint 1 (Modelo Entidad Relación)
 

@@ -1,4 +1,4 @@
-[Volver al sprint 0](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-0---Visión-de-Arquitectura)
+[Volver al sprint 0](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-0---Visión-de-Arquitectura)
 
 # Aspectos que han funcionado
 

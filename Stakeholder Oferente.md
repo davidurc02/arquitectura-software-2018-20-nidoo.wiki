@@ -1,4 +1,4 @@
-[Volver a Stakeholders](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Stakeholders)
+[Volver a Stakeholders](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Stakeholders)
 
 # Ficha Persona - D3
 * Dueño de sitios de parqueo

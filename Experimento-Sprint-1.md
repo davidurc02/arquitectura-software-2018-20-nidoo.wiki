@@ -1,4 +1,4 @@
-[Volver al sprint 1](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-1---Latencia)
+[Volver al sprint 1](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-1---Latencia)
 
 ## Estilo de arquitectura seleccionado
 
@@ -24,7 +24,7 @@ Se seleccionó el estilo de arquitectura LMAX debido a su utilidad para procesar
 
 ## Modelos y vistas diseñadas durante este sprint
 
-1.	Múltiples copias de procesamiento: [Modelo de red](https://github.com/MISO-4206/201820-Repo-Grupo-04/wiki/Sprint-1---Vistas-de-Arquitectura#modelo-de-red)
+1.	Múltiples copias de procesamiento: [Modelo de red](https://github.com/davidurc02/arquitectura-software-2018-20-nidoo/wiki/Sprint-1---Vistas-de-Arquitectura#modelo-de-red)
 2.	Incrementar recursos: 
     a.	vista despliegue: Modelo de aplicación y modelo de red. 
     b.	Vista de concurrencia: modelo de asignación de concurrencia
